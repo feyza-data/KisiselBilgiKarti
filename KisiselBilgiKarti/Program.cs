@@ -42,7 +42,7 @@ namespace KisiselBilgiKarti
              Console.WriteLine("BOY  : " + boy);
              Console.WriteLine("KİLO : " + kilo);
              Console.WriteLine("ÖĞRENCİ MİSİNİZ? : " +ogrenciMi);
-             Console.WriteLine("İSMİNİZİN BAŞ HARFİNİZİ GİRİNİZ: " + basHarf);
+             Console.WriteLine("İSMİNİZİN BAŞ HARFİNİ GİRİNİZ: " + basHarf);
              Console.WriteLine();
              Console.WriteLine("================================");
 
